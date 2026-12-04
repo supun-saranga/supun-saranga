@@ -25,7 +25,7 @@
 
   </td>
     <td width="45%" align="center" valign="middle">
-      <img alt="Neon AI Brain" width="380" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaG5tNm96Z3R4am15aGZ3bDV4aW50c2E3OGV0dGN0bWxhYXV5Y3JmYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l41lFw057lAJQMwg0/giphy.gif" />
+      <img alt="Data Science and AI Animation" width="380" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" />
     </td>
   </tr>
 </table>
