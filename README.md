@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Supun%20Saranga&fontSize=45&fontColor=ffffff&animation=fadeIn" alt="Supun Saranga Header" />
+  <img src="./header.svg" alt="Supun Saranga Glitch Header" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Supun Saranga</h1>
