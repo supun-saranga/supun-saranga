@@ -25,7 +25,7 @@
 
   </td>
     <td width="45%" align="center" valign="middle">
-      <img alt="AI and Machine Learning" width="380" src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" />
+      <img alt="Neon AI Brain" width="380" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaG5tNm96Z3R4am15aGZ3bDV4aW50c2E3OGV0dGN0bWxhYXV5Y3JmYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l41lFw057lAJQMwg0/giphy.gif" />
     </td>
   </tr>
 </table>
