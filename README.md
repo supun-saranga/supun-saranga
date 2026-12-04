@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=YOUR_GITHUB_USERNAME.YOUR_GITHUB_USERNAME&left_color=0F2027&right_color=0e75b6&left_text=Profile%20Views" alt="Profile Views" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=supun-saranga.supun-saranga&left_color=0F2027&right_color=0e75b6&left_text=Profile%20Views" alt="Profile Views" />
 </p>
 
 <table align="center">
@@ -32,9 +32,20 @@
 
 ---
 
+<h3 align="center">🐍 My Contribution Snake:</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/supun-saranga/supun-saranga/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/supun-saranga/supun-saranga/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/supun-saranga/supun-saranga/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+---
+
 <h3 align="center">🤝 Connect with me:</h3>
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noreferrer">
+  <a href="https://github.com/supun-saranga" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="45" width="45" />
   </a>
   &nbsp;&nbsp;&nbsp;
@@ -73,12 +84,12 @@
 <h3 align="center">📊 GitHub Statistics:</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="42%" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=supun-saranga&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=supun-saranga&layout=compact&theme=tokyonight&hide_border=true" width="42%" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=supun-saranga&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
