@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./header.svg" alt="Supun Saranga Glitch Header" width="100%" />
+  <img src="./header.gif" alt="Supun Saranga Glitch Header" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Supun Saranga</h1>
-<h3 align="center">🎓 Data Science Undergraduate | SLTC Research University</h3>
+<p align="center"><b>🎓 Data Science Undergraduate | SLTC Research University</b></p>
 <p align="center">
   Passionate about Data Science, Artificial Intelligence, Machine Learning and turning data into meaningful insights.
 </p>
