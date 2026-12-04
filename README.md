@@ -25,7 +25,7 @@
 
   </td>
     <td width="45%" align="center" valign="middle">
-      <img alt="Data Science & Coding" width="380" src="https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e" />
+      <img alt="AI and Machine Learning" width="380" src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" />
     </td>
   </tr>
 </table>
