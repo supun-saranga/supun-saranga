@@ -59,7 +59,13 @@
 
 <p align="center">
   <b>Currently Exploring:</b><br><br>
-  <code>Python for Data Science</code> • <code>NumPy & Pandas</code> • <code>Data Visualization</code> • <code>Statistics</code> • <code>Machine Learning</code> • <code>Artificial Intelligence</code>
+  <img src="https://img.shields.io/badge/Python_for_Data_Science-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy_&_Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data_Visualization-FF6F00?style=for-the-badge&logo=plotly&logoColor=white" />
+  <br>
+  <img src="https://img.shields.io/badge/Statistics-008080?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
 
 ---
@@ -67,8 +73,8 @@
 <h3 align="center">📊 GitHub Statistics:</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="42%" alt="Top Languages" />
 </p>
 
 <p align="center">
