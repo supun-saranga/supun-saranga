@@ -107,8 +107,7 @@
 <p align="center">
   Thanks for visiting my profile! 😊
 </p><p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f14,50:165b8c,100:00f0ff&height=190&section=header&text=Supun%20Saranga&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20Undergraduate%20%7C%20AI%20%7C%20ML&descAlignY=60&descSize=17&animation=fadeIn" alt="Supun Saranga Header" width="100%" />
-</p>
+  <img src="https://capsule-render.vercel.app/api?
 
 
 
