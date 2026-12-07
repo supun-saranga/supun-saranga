@@ -110,20 +110,5 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f14,50:165b8c,100:00f0ff&height=190&section=header&text=Supun%20Saranga&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20Undergraduate%20%7C%20AI%20%7C%20ML&descAlignY=60&descSize=17&animation=fadeIn" alt="Supun Saranga Header" width="100%" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Supun Saranga</h1>
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Data+Science+Undergraduate+%40+SLTC+Research+University;Exploring+Python%2C+Machine+Learning+%26+AI;Turning+Raw+Data+into+Meaningful+Insights" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=supun-saranga.supun-saranga&left_color=0b0f14&right_color=165b8c&left_text=Profile%20Views" alt="Profile Views" />
-</p>
-
-<table align="center">
-  <tr>
-    <td width="55%" valign="middle">
 
 
